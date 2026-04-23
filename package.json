@@ -1,0 +1,56 @@
+{
+  "name": "acd-persona-generator",
+  "version": "0.1.0",
+  "description": "Generate ACD-compliant AI agent persona specifications. Not just system prompts — complete character architectures with Level 2 loop design, drift defense, and behavioral memory.",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "agent-character-design",
+    "acd",
+    "persona",
+    "ai-agent",
+    "character-design",
+    "behavioral-design"
+  ],
+  "author": "Zico <zico@agentcharacterdesign.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/agent-character-design/acd-persona-generator-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/agent-character-design/acd-persona-generator-mcp/issues"
+  },
+  "homepage": "https://github.com/agent-character-design/acd-persona-generator-mcp#readme",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "acd-persona-generator": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "lint": "eslint src/",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ]
+}
